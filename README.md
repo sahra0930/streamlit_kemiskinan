@@ -3,7 +3,7 @@
 > Dashboard interaktif untuk menganalisis dan memprediksi tingkat kemiskinan di Indonesia menggunakan algoritma **Decision Tree Classifier** dengan akurasi **97.09%**.
 
 ## 🚀 Live Demo
-🔗 **Akses Dashboard:** [dashboard-kemiskinan.streamlit.app](https://dashboard-kemiskinan.streamlit.app)
+🔗 **Akses Dashboard:** https://dashboard-kemiskinan-kel3.streamlit.app/
 
 ## 📋 Fitur Utama
 - 📊 **Eksplorasi Data** - Lihat dan analisis dataset
